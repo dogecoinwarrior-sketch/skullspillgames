@@ -71,3 +71,4 @@ section:not(.hero){padding-block:42px}
 .card div{aspect-ratio:2.1}
 .card h3{letter-spacing:.3px}
 @media(max-width:800px){.hero .wrap{margin-bottom:0}#studio .wrap{gap:24px}#studio p{font-size:17px}#studio img{display:none}nav a{padding-block:10px}}
+footer .wrap{flex-wrap:wrap}footer a{white-space:nowrap}@media(min-width:801px) and (max-width:1050px){footer .wrap{display:grid;grid-template-columns:1fr 1fr;gap:20px}footer a:nth-child(even){justify-self:end}}
