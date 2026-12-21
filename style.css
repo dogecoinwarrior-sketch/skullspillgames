@@ -72,3 +72,12 @@ section:not(.hero){padding-block:42px}
 .card h3{letter-spacing:.3px}
 @media(max-width:800px){.hero .wrap{margin-bottom:0}#studio .wrap{gap:24px}#studio p{font-size:17px}#studio img{display:none}nav a{padding-block:10px}}
 footer .wrap{flex-wrap:wrap}footer a{white-space:nowrap}@media(min-width:801px) and (max-width:1050px){footer .wrap{display:grid;grid-template-columns:1fr 1fr;gap:20px}footer a:nth-child(even){justify-self:end}}
+.card .raven{position:relative}
+.card .raven img{position:absolute;width:203%;height:203%;bottom:0;left:0;object-position:left 63%;transform-origin:24% 75%}
+.breach{display:grid;gap:5%;grid-template-columns:1fr 1fr;align-items:center}
+.breach figure{margin:0}
+.breach figure img{width:100%;display:block}
+.breach figcaption{margin-top:8px;color:#bbb;font-size:14px}
+@media(min-width:801px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2vw,36px)}.card h3{font-size:clamp(23px,2.3vw,34px)}}
+@media(max-width:960px){.breach{grid-template-columns:1fr;gap:20px}}
+.breach h2{font-size:clamp(26px,8.5vw,52px)}
