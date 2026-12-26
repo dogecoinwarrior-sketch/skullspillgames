@@ -3,18 +3,68 @@
 <title>Members | Skull Spill Games</title>
 <meta name="description" content="How to join the Skull Spill Games community and access private alpha playtests.">
 <link rel="canonical" href="https://skullspillgames.com/members.html">
-<link rel="icon" href="favicon.ico"><link rel="stylesheet" href="style.css"></head>
+<link rel="icon" href="favicon.ico"><link rel="stylesheet" href="style.css"><style>
+.lobby{max-width:1060px;padding-block:clamp(32px,4vw,62px) 78px}
+.intro,.preview{display:grid;align-items:center;grid-template-columns:1.2fr 1fr;gap:6%}
+.intro img{width:min(65%,230px);justify-self:center}
+.intro h1{font-size:clamp(56px,7vw,95px);margin:15px 0}
+.intro p{margin:12px 0 23px;max-width:490px}
+.panels{margin-top:42px;border-top:1px solid #ffffff38}
+.panels details{border-bottom:1px solid #ffffff38}
+.panels summary{cursor:pointer;list-style:none;display:flex;gap:clamp(14px,2vw,30px);align-items:center;padding:24px 0;font:400 clamp(21px,3.2vw,34px)/1.25 Anton,Impact,sans-serif;text-transform:uppercase}
+summary::-webkit-details-marker{display:none}
+summary span,.pane strong{color:#ff6576;font:bold 13px/1.4 Arial;letter-spacing:1px;text-transform:uppercase}
+summary:after{content:'+';margin-left:auto;font:32px/1 Arial}
+details[open] summary:after{content:'−';color:var(--red)}
+summary:hover,dt{color:#ff8590}
+summary:focus-visible,select:focus-visible{outline:3px solid #ffdc76;outline-offset:4px}
+.pane{padding:4px 0 34px clamp(0px,5vw,50px)}
+.pane p{margin:8px 0 20px}
+.pane h2{font:700 17px Arial;text-transform:none}
+.pane ul{padding-left:19px;margin:10px 0;color:#c9c8ca;font-size:16px}
+.pane li{margin:4px 0}.pane li::marker{color:#ff5266}
+.pane label,dt{font-weight:bold}
+.pane select{display:block;width:100%;background:#1c1b21;color:inherit;font:inherit;border:1px solid #ffffff50;border-radius:4px;padding:10px;margin:7px 0 16px}
+#game{display:block;position:relative;overflow:hidden;border-radius:4px;background:#17161a}
+#game img{display:block;width:100%;aspect-ratio:2.32;object-fit:cover}
+#caption{position:absolute;inset:auto 0 0;background:linear-gradient(transparent,#080709f5);padding:42px 16px 12px;font-weight:bold;color:white}
+dl{display:grid;grid-template-columns:auto 1fr;gap:10px 22px}dd{margin:0;color:#c9c8ca}
+@media(max-width:720px){.intro,.preview{grid-template-columns:1fr;gap:20px}.intro img{display:none}.pane{padding-left:0}.panels{margin-top:30px}dl{display:block}dd{margin-bottom:12px}}
+</style></head>
 <body><header><div class="wrap"><a class="brand" href="index.html"><img src="assets/badge.png" alt="">Skull Spill <em>Games</em></a><nav><a href="index.html#games">Games</a><a href="index.html#studio">About</a><a href="index.html#press">Press</a><a aria-current="page" href="members.html">Members</a><a href="#contact">Contact</a></nav></div></header>
 
-<main class="members"><section class="wrap access">
-<div><div class="tag">Private playtests</div><h1>Members</h1>
-<p>Sign-in and downloads aren’t open yet. Join our Discord for playtest announcements and a place to share feedback.</p>
+<main class="members">
+<div class="wrap lobby">
+<div class="intro"><div><div class="tag">Private playtests</div><h1>Members</h1>
+<p>Applications are closed for all four games. Join Discord to hear when the next test opens.</p>
 <a class="btn" href="https://discord.gg/mQ5ntnv2SH">Join Discord ↗</a></div>
-<img src="assets/badge.png" alt=""></section>
-<section class="wrap steps"><h2>How testing will work</h2>
-<div class="grid"><div><h3>01 &nbsp; Sign in</h3><p>Use the Discord account that received your alpha role. Each game has its own role.</p></div>
-<div><h3>02 &nbsp; Review the terms</h3><p>Read and accept the playtest terms to see the games you’re invited to test.</p></div>
-<div><h3>03 &nbsp; Get the launcher</h3><p>Download the Windows installer here, then connect the launcher to install your games. Keep your access code private.</p></div></div>
-</section></main>
+<img src="assets/badge.png" alt=""></div>
+<div class="panels">
+<details id="apply"><summary><span>01</span>Apply for Alpha Testing</summary>
+<div class="pane preview">
+<div><label for="title">Choose a game</label>
+<select id="title"><option value="dead-republic">Dead Republic</option><option value="keel-and-cove">Keel &amp; Cove</option><option value="rutbreaker">Rutbreaker</option><option value="reaper-09">REAPER-09</option></select>
+<a id="game" href="dead-republic.html"><img id="art" alt="" src="assets/dead-republic.jpg"><span id="caption">Explore Dead Republic ↗</span></a></div>
+<div><strong>Applications closed</strong>
+<p>When testing opens, sign in with the Discord account you use in our server and apply for one game at a time.</p>
+<h2>What you’ll need</h2>
+<ul><li>A contact email</li><li>Your Windows version, CPU, GPU and RAM</li><li>Your time zone and usual play times</li><li>A few words about your experience. First-time testers are welcome.</li></ul>
+</div></div></details>
+<details id="status"><summary><span>02</span>Application Status</summary>
+<div class="pane"><p>Sign-in is currently closed. Once you’ve applied, sign in with the same Discord account to see your decisions by game.</p>
+<dl><dt>Pending</dt><dd>The studio is reviewing your application.</dd><dt>Approved</dt><dd>Check My Games for your playtest agreement.</dd><dt>Declined</dt><dd>You weren’t selected for this test.</dd></dl></div></details>
+<details id="library"><summary><span>03</span>My Games</summary>
+<div class="pane"><p>Downloads are closed. Once you’re approved, accept the playtest terms here and download the Windows launcher. Each game requires its own Discord alpha role.</p><p>Keep pairing codes and private builds to yourself.</p></div></details>
+</div></div></main>
+<script>
+const picker = document.querySelector('#title');
+function preview() {
+  const item = picker.selectedOptions[0];
+  document.querySelector('#art').src = 'assets/' + item.value + '.jpg';
+  document.querySelector('#game').href = item.value + '.html';
+  document.querySelector('#caption').textContent = 'Explore ' + item.text + ' ↗';
+}
+picker.addEventListener('change', preview);
+window.addEventListener('pageshow', preview);
+</script>
 <footer id="contact"><div class="wrap"><a class="brand" href="index.html"><img src="assets/badge.png" alt="">Skull Spill <em>Games</em></a><a href="mailto:skullspillgames@yahoo.com">skullspillgames@yahoo.com</a><a rel="me" href="https://x.com/SkullSpillGames">X · @SkullSpillGames</a><a class="btn join-discord" aria-label="Join Discord for Skull Spill Games" href="https://discord.gg/mQ5ntnv2SH"><img src="assets/badge.png" alt="" width="28" height="28">Join Discord</a><a href="#">Back to top ↑</a></div></footer></body></html>
-
