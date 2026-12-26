@@ -112,3 +112,13 @@ footer .join-discord:focus-visible{outline:3px solid white;outline-offset:4px}
  footer .wrap a:last-child{grid-area:auto;justify-self:center;grid-column:1/-1}
  footer .wrap a:nth-child(2){justify-self:start}
 }
+
+nav [aria-current=page]{color:var(--red)}
+.members{background:radial-gradient(ellipse at 76% 21%,#47101b,transparent 42%)}
+.access{display:flex;align-items:center;justify-content:space-between;gap:6%;border-bottom:1px solid var(--line)}
+.access img{width:min(24%,260px);margin-right:8%}
+.access p{max-width:530px;margin:18px 0 30px}
+.access h1{font-size:clamp(52px,8vw,120px);margin-top:18px}
+.steps p{font-size:17px;margin-top:12px}
+@media(max-width:960px){nav{gap:14px;font-size:11px;letter-spacing:1px}}
+@media(max-width:600px){.access img{display:none}.members{background:linear-gradient(140deg,#320f17,transparent 46%)}nav{gap:clamp(7px,3vw,15px);font-size:clamp(9px,2.6vw,12px);letter-spacing:.4px;flex-wrap:wrap;justify-content:center}}
