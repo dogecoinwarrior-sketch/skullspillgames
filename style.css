@@ -143,3 +143,8 @@ nav a:focus-visible,.btn:focus-visible{outline:3px solid #ffdf70;outline-offset:
 .actions .watch:hover{background:#fff7ea}
 @media(max-width:800px){.featured h1{font-size:clamp(42px,13.4vw,92px)}.featured .tag{font-size:10px;letter-spacing:1px;gap:8px}.actions .btn{font-size:11px;letter-spacing:.6px;padding:14px 12px}.featured{padding-bottom:42px}.featured img{height:65%;object-position:69% center}.featured:after{background:linear-gradient(transparent 24%,#0c0c0eaf 48%,#0c0c0e 65%)}}
 @media(max-width:380px){.actions{gap:8px}.actions .btn{font-size:10px;padding:14px 8px}}
+.grid.library{grid-template-columns:1fr}
+@media(min-width:670px){#concept-art .grid{grid-template-columns:repeat(2,minmax(0,1fr))}#concept-art img{aspect-ratio:3/2}}
+@media(min-width:670px){.grid.library{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1180px){.grid.library{grid-template-columns:repeat(4,minmax(0,1fr))}.library h3{font-size:clamp(24px,2vw,34px)}}
+@media(max-width:800px){.hero.ashen img{height:66%;object-position:50% center}.hero.ashen:after{background:linear-gradient(0deg,#08080a 35%,#08080ad9 44%,transparent 77%)}}
