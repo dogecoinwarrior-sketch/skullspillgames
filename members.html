@@ -3,7 +3,7 @@
 <title>Members | Skull Spill Games</title>
 <meta name="description" content="How to join the Skull Spill Games community and access private alpha playtests.">
 <link rel="canonical" href="https://skullspillgames.com/members.html">
-<link rel="icon" href="favicon.ico"><link rel="stylesheet" href="style.css?v=social-x1"><style>
+<link rel="icon" href="favicon.ico"><link rel="stylesheet" href="style.css?v=social-x2"><style>
 .lobby{max-width:1060px;padding-block:clamp(16px,2vw,28px) 78px}
 .preview{display:grid;align-items:center;grid-template-columns:1.2fr 1fr;gap:6%}
 .studio-banner{display:block;width:100%;height:auto;aspect-ratio:3/1;object-fit:cover;object-position:center 57%;background:#0c090d}.members{background:#0c0c0e}.intro{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:30px}.intro .btn{flex:none}
@@ -15,7 +15,7 @@
 summary::-webkit-details-marker{display:none}
 summary span,.pane strong{color:#ff6576;font:bold 13px/1.4 Arial;letter-spacing:1px;text-transform:uppercase}
 summary:after{content:'+';margin-left:auto;font:32px/1 Arial}
-details[open] summary:after{content:'âˆ’';color:var(--red)}
+details[open] summary:after{content:'\2212';color:var(--red)}
 summary:hover,dt{color:#ff8590}
 summary:focus-visible,select:focus-visible{outline:3px solid #ffdc76;outline-offset:4px}
 .pane{padding:4px 0 34px clamp(0px,5vw,50px)}
@@ -38,24 +38,24 @@ details{scroll-margin-top:20px}.pane a:focus-visible{outline:3px solid #ffdf70;o
 <div class="wrap lobby">
 <div class="banner-frame"><img class="studio-banner" src="assets/members-banner.png" alt="Skull Spill Games" width="1920" height="1080"><span class="studio-mark"><img src="assets/badge.png" alt=""></span></div><div class="intro"><div><h1>Members</h1>
 <p>Applications and sign-in are closed for all listed playtests. Join Discord to hear when the next test opens.</p>
-</div><a class="btn" href="https://discord.gg/mQ5ntnv2SH">Join Discord â†—</a>
+</div><a class="btn" href="https://discord.gg/mQ5ntnv2SH">Join Discord &#8599;</a>
 </div>
 <div class="panels">
 <details id="apply"><summary><span>01</span>Apply for Alpha Testing</summary>
 <div class="pane preview">
 <div><label for="title">Choose a game</label>
 <select id="title"><option id="dead-republic" value="dead-republic">Dead Republic</option><option id="keel-and-cove" value="keel-and-cove">Keel &amp; Cove</option><option id="rutbreaker" value="rutbreaker">Rutbreaker: Off-Road Simulator</option><option id="ashenclast" value="ashenclast" data-page="ashen-clast.html" data-art="assets/development/ashen-clast-combo.jpg">Ashenclast</option></select>
-<a id="game" href="dead-republic.html"><img id="art" alt="" src="assets/dead-republic.jpg"><span id="caption" aria-live="polite">Explore Dead Republic â†—</span></a></div>
+<a id="game" href="dead-republic.html"><img id="art" alt="" src="assets/dead-republic.jpg"><span id="caption" aria-live="polite">Explore Dead Republic &#8599;</span></a></div>
 <div><strong>Applications closed</strong>
 <p>When testing opens, sign in with the Discord account you use in our server. Apply separately for each game.</p>
-<h2>What youâ€™ll need</h2>
+<h2>What you&#8217;ll need</h2>
 <ul><li>A contact email</li><li>Your Windows version, CPU, GPU and RAM</li><li>Your time zone and usual play times</li><li>A few words about your experience. First-time testers are welcome.</li></ul>
 </div></div></details>
 <details id="status"><summary><span>02</span>Application Status</summary>
 <div class="pane"><p>Sign-in is currently closed. Use the same Discord account to check each application and read your private inbox when testing opens.</p>
-<dl><dt>Pending</dt><dd>The studio is reviewing your application.</dd><dt>Approved</dt><dd>Your seat is reserved. Read the agreement in your private inbox. You can print or download it before signing.</dd><dt>Signed</dt><dd>Keep your signed copy and receipt. Staff will verify your signature before granting access.</dd><dt>Verified</dt><dd>Once your game role is active, look in My Games for the launcher.</dd><dt>Declined</dt><dd>You werenâ€™t selected for this test.</dd></dl></div></details>
+<dl><dt>Pending</dt><dd>The studio is reviewing your application.</dd><dt>Approved</dt><dd>Your seat is reserved. Read the agreement in your private inbox. You can print or download it before signing.</dd><dt>Signed</dt><dd>Keep your signed copy and receipt. Staff will verify your signature before granting access.</dd><dt>Verified</dt><dd>Once your game role is active, look in My Games for the launcher.</dd><dt>Declined</dt><dd>You weren&#8217;t selected for this test.</dd></dl></div></details>
 <details id="library"><summary><span>03</span>My Games</summary>
-<div class="pane"><p>Downloads are closed. After staff verify your signed agreement and grant the gameâ€™s Discord alpha role, youâ€™ll find your Windows launcher and authorized games here.</p><p>Keep pairing codes and private builds to yourself.</p></div></details>
+<div class="pane"><p>Downloads are closed. After staff verify your signed agreement and grant the game&#8217;s Discord alpha role, you&#8217;ll find your Windows launcher and authorized games here.</p><p>Keep pairing codes and private builds to yourself.</p></div></details>
 </div></div></main>
 <script>
 const picker = document.querySelector('#title');
@@ -63,7 +63,7 @@ function preview() {
   const item = picker.selectedOptions[0];
   document.querySelector('#art').src = item.dataset.art || 'assets/' + item.value + '.jpg';
   document.querySelector('#game').href = item.dataset.page || item.value + '.html';
-  document.querySelector('#caption').textContent = 'Explore ' + item.text + ' â†—';
+  document.querySelector('#caption').textContent = 'Explore ' + item.text + ' \u2197';
 }
 
 const application = document.querySelector('#apply');
@@ -86,4 +86,4 @@ picker.addEventListener('change', () => {
 window.addEventListener('hashchange', followGame);
 window.addEventListener('pageshow', followGame);
 </script>
-<footer id="contact"><div class="wrap"><a class="brand" href="index.html"><span class="studio-mark"><img src="assets/badge.png" alt=""></span>Skull Spill <em>Games</em></a><a href="mailto:skullspillgames@yahoo.com">skullspillgames@yahoo.com</a><a rel="me" href="https://x.com/SkullSpillGames">X Â· @SkullSpillGames</a><a class="btn join-discord" aria-label="Join Discord for Skull Spill Games" href="https://discord.gg/mQ5ntnv2SH"><span class="studio-mark"><img src="assets/badge.png" alt=""></span>Join Discord</a><a href="#">Back to top â†‘</a></div></footer></body></html>
+<footer id="contact"><div class="wrap"><a class="brand" href="index.html"><span class="studio-mark"><img src="assets/badge.png" alt=""></span>Skull Spill <em>Games</em></a><a href="mailto:skullspillgames@yahoo.com">skullspillgames@yahoo.com</a><a rel="me" href="https://x.com/SkullSpillGames">X &#183; @SkullSpillGames</a><a class="btn join-discord" aria-label="Join Discord for Skull Spill Games" href="https://discord.gg/mQ5ntnv2SH"><span class="studio-mark"><img src="assets/badge.png" alt=""></span>Join Discord</a><a href="#">Back to top &#8593;</a></div></footer></body></html>
